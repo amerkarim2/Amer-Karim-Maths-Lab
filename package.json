@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-maths-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Amer Karim Maths Lab: binomial theorem, derivatives, related rates, maxima and minima, vectors and planes, in Arabic for Thanawiya students",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node test.js && node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
