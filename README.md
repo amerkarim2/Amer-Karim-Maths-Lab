@@ -4,7 +4,7 @@ A static study tool that takes the Thanawiya calculus and geometry work from the
 sheet to the screen. The page itself is in Arabic, because that is how the
 student meets it in the book.
 
-Live page: <https://amerkarim114-hab.github.io/Amer-Karim-Maths-Lab/>
+Live page: <https://amerkarim2.github.io/Amer-Karim-Maths-Lab/>
 
 ## What is on the page
 
@@ -42,7 +42,7 @@ Both suites run in CI on Node 18, 20 and 22.
 ## Run it
 
 ```sh
-git clone https://github.com/amerkarim114-hab/Amer-Karim-Maths-Lab.git
+git clone https://github.com/amerkarim2/Amer-Karim-Maths-Lab.git
 cd Amer-Karim-Maths-Lab
 node test.js       # the original smoke test
 node --test        # 14 test groups
